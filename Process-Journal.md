@@ -29,3 +29,13 @@ I think it's a promising start. My intention is to have two major focal points c
 Here's the temp map going into a bit more detail using the bubble chart. I think this map is going to be subject to change, especially when I start implementing it. Since I'm not quite sure what makes a good Quake level, I'll start implementing this map earlier and testing it as I'll be learning as I go.
 
 Looking at this map, I focus on asymmetry and contrast between height levels and the size of areas and paths. From what I've experienced, those traits should make for a fun map. What I'm not quite sure on is the little challenges of each areas, such as a tight rope segment or a maze section. I think these will be fun if used sparingly and not in major focal points. These challenges should be rewarded properly (health, powerups) and punished sparingly (simply dropping to a lower level). Again, we'll see how this goes. I'm excited already!!
+
+## 3/5/20
+Asked for some feedback from my peers (thanks John!), got some helpful advice! Also reiterates and confirms some of my own fears and risks about this project. Let's assess these risks and mitigate.
+
+- Be concerned about the size of each focal point
+- Be concerned about the number of focal points. As John points out, points farther away from action encourages players to not travel there. If they don't,
+	That area shouldn't be a part of it.
+- Taking both points into account, Quake maps are typically better when smaller, compact, chaotic.
+
+The solution? Playtest. This week I'll start greyboxing and immediately start testing to see if there are areas where people aren't dying, or if players are confused on where to go or any other issue that may come with having two many areas.
