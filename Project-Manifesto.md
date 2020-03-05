@@ -1,6 +1,7 @@
 # Manifesto
 ## Last update 3/5/20
-<ol> Design Objectives
+### Design Objectives
+<ol>
 <li> Asymmetry (except when symmetry makes sense)</li>
 <li> Contrast</li>
     <ol>
