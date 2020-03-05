@@ -1,4 +1,3 @@
-# Process Journal
 This is where I'll do my best to follow MDMA guidelines on proper documentation of the design and development of this project! 
 
 ### 3/3/20
