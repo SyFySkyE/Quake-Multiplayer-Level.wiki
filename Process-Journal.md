@@ -1,8 +1,8 @@
 # Process Journal
-This is where I'll attempt to follow MDMA guidelines on proper documentation of the design and development of this project.
+This is where I'll do my best to follow MDMA guidelines on proper documentation of the design and development of this project! 
 
 ### 3/3/20
-Alright, gotta get my project all set up. Bless the people that make this as easy as it is.
+Alright, gotta get my project all set up! Bless the people that make this as easy as it is.
 I'm going into this with a fairly blank mind, I don't have any kind of expectation or any idea of what kind of experience I want to make with this, aside from being a multiplayer map.
 Just like with MegaMan Maker, I'll learn the tools and mess around and see if inspiration strikes.
 And if it's anything like MegaMan Maker, I'll be able to make something interesting. Just hope there's more levers and values I can play with compared to MegaMan Maker. 
@@ -16,6 +16,8 @@ There is something worrying me compared to other level editors I've played with.
 I spent what little free time I had today watching John Romero play Quake on Dev Plays. I also watched some videos on walkthroughs of The Abandoned Base and some videos from people talking about why they love Romero's design. It's really fascinating to just listen to Romero talk. For some reason, I thought he'd be... Meaner? I'm not quite sure what I mean. He's just _really_ good at communicating his design processes. Anyway, off-topic. I've gotten some good ideas for the level, though. I'll write this in my manifesto later today, but I'm starting to see why The Abandoned Base is so good. A lot of the design is still used today. It made me think back to the analysis of the map Hijacked I made a week ago. A lot of the same stuff. Multiple in's and out's, a bunch of them for major landmarks. A mix, or contrast between large open areas and closed claustrophobic areas. I think this is gonna be the basis for the top-down map I'll make later tonight.
 
 ### 3/5/20
+(This entry references the innital maps posted on the [2D Top Down Map]([2D Top Down Map Page](https://github.com/SyFySkyE/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)). I've posted the pictures here as well, but that may change depending on how clunky this journal gets.)
+
 Made a bubble chart this morning. Interesting how laying out a bunch of circles in a blank Illy file and rearranging them for a half hour and I feel like progress is happening. Anyway, here's the initial bubble chart.
 
 ![Innit bubble chart](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/Initial%20bubble%20chart%203%205%2020-01-01.png)
