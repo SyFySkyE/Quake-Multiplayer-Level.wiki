@@ -1,6 +1,6 @@
 This is where I'll do my best to follow MDMA guidelines on proper documentation of the design and development of this project! 
 
-### 3/3/20
+## 3/3/20
 Alright, gotta get my project all set up! Bless the people that make this as easy as it is.
 I'm going into this with a fairly blank mind, I don't have any kind of expectation or any idea of what kind of experience I want to make with this, aside from being a multiplayer map.
 Just like with MegaMan Maker, I'll learn the tools and mess around and see if inspiration strikes.
@@ -9,12 +9,12 @@ And if it's anything like MegaMan Maker, I'll be able to make something interest
 Just finished with the tutorial. It seems like Probuilder but much easier and snappier? I guess since these games were still much more grid based. I wonder how I could make those diagonal walls and routes like in Doom. Overall, I'm pretty excited by the potential these tools are giving me. I'm still not quite sure what my design goals are, but I think I'll spend most of tomorrow playing around Trenchbroom, playing through the main Quake mode and possibly some custom multiplayer maps. By tomorrow night I'll hopefully have a rough idea of what my design goals are and even a 2D top-down
 sketch. 
 
-### 3/4/20
+## 3/4/20
 There is something worrying me compared to other level editors I've played with. Up to this point, I've used editors for games that I either played a lot in or I felt like I understood the general feel of. For those games, I felt like I knew what went into a good level. That really isn't the case with me and Quake. I only played Quake for the first time a few weeks ago, and I haven't played very much. When I played The Abandoned Base with some friends recently, I was told that that map was supposedly one of the best. Whenever I Google it, people say the same thing. And I don't really quite understand it. It's not that I think it's a bad map, I just feel like I don't really don't /get/ it. I feel like I don't really jive with Quake as I did with Doom, and I really don't know what goes into a good Quake level. I wish I had more time to play through all the games, but maybe I can look at this differently. Maybe I can use my inexperience to bring a fresh new perspective and make an interesting map. 
 
 I spent what little free time I had today watching John Romero play Quake on Dev Plays. I also watched some videos on walkthroughs of The Abandoned Base and some videos from people talking about why they love Romero's design. It's really fascinating to just listen to Romero talk. For some reason, I thought he'd be... Meaner? I'm not quite sure what I mean. He's just _really_ good at communicating his design processes. Anyway, off-topic. I've gotten some good ideas for the level, though. I'll write this in my manifesto later today, but I'm starting to see why The Abandoned Base is so good. A lot of the design is still used today. It made me think back to the analysis of the map Hijacked I made a week ago. A lot of the same stuff. Multiple in's and out's, a bunch of them for major landmarks. A mix, or contrast between large open areas and closed claustrophobic areas. I think this is gonna be the basis for the top-down map I'll make later tonight.
 
-### 3/5/20
+## 3/5/20
 (This entry references the innital maps posted on the ([2D Top Down Map Page](https://github.com/SyFySkyE/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)). I've posted the pictures here as well, but that may change depending on how clunky this journal gets.)
 
 Made a bubble chart this morning. Interesting how laying out a bunch of circles in a blank Illy file and rearranging them for a half hour and I feel like progress is happening. Anyway, here's the initial bubble chart.
@@ -41,7 +41,7 @@ Asked for some feedback from my peers (thanks John!), got some helpful advice! A
 The solution? Playtest. This week I'll start greyboxing and immediately start testing to see if there are areas where people aren't dying, or if players are confused on where to go or any other issue that may come with having two many areas.
 
 
-### 3/10/20
+## 3/10/20
 Whew! Back. Real life got in the way pretty bad, but we're back! Just in time for a virus to take me out again. Maybe if I get quarantined I can focus on this more... 
 _Anyway._ After some early playtest I had with my previous level, I found that scaling the map back a bit will give the map a greater focus. My goal here was to fix the issues the previous map had: Confusing layout, multiple major focal points that split action up, players couldn't find each other and they couldn't memorize it very well. Let's take a look at the revised map.
 
@@ -49,10 +49,10 @@ _Anyway._ After some early playtest I had with my previous level, I found that s
 
 Since this map has a focused center and I'm sick of not having a name, I went this COMMAND_CENTER for now.
 
-### 3/11/20
+## 3/11/20
 I've finished about half of the map now. Things are going quite well. I think it'd be interesting for some focal points to have different height levels and ways for the player to explore them. This can count as an entrance/exit. Two of the points used to have a one-way teleport and elevator, but I'd be cutting down an exit and we need at least three for the side points! Also one of the playtesters mentioned liking the ring around the rosie type of path, which is interesting! I thought all players would focus on the center, but maybe I can make interesting paths between the side points as well.
 
-### 3/12/20
+## 3/12/20
 Yikes. This map got really outta control. After I finished desiging the fourth room, which ended up being at an odd angle and a very interesting path within it, my tech debt boiled over. I was focused too much on just getting the block out done while not really focusing on the bad verts that littered the level.
 
 ![Yikes!](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/quakeBad.PNG)
@@ -61,7 +61,7 @@ So I ended up starting over from scratch. Well, not really. I had figured out th
 
 ![Much better!](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/quakeGood.PNG)
 
-### 3/13/20
+## 3/13/20
 Alright! This iteration is finally complete. As I built out the map, I had some fun ideas on how to spruce up the implementation of the outline. I made sure to alternate between the size of rooms, the height, rooms that connect to multiple levels and the complexity of each room. For rooms that connected to different heights, I made sure each did so differently. One room's stair case circles outside the main focal point. Another has two differing paths where the higher has better items but has holes that drop to to the lower! I also placed the rocket launcher in the middle of the lower point, on top of a brush. The only way to collect it is to drop down from the top, where all the action will be. Everywhere else can see it, but can't reach it. 
 
 Time to write up a feedback form and see if I can convince some friends to play it with me. I wonder if I can find veteran Quake players online that'll test it as well...
