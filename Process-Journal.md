@@ -64,4 +64,18 @@ So I ended up starting over from scratch. Well, not really. I had figured out th
 ## 3/13/20
 Alright! This iteration is finally complete. As I built out the map, I had some fun ideas on how to spruce up the implementation of the outline. I made sure to alternate between the size of rooms, the height, rooms that connect to multiple levels and the complexity of each room. For rooms that connected to different heights, I made sure each did so differently. One room's stair case circles outside the main focal point. Another has two differing paths where the higher has better items but has holes that drop to to the lower! I also placed the rocket launcher in the middle of the lower point, on top of a brush. The only way to collect it is to drop down from the top, where all the action will be. Everywhere else can see it, but can't reach it. 
 
+I'm very curious as to what players will think about the number of pickups, spawn location and the gaps in [this](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/Quakegap.PNG) route. 
+
+Here are some other screens from the initial greybox!
+
+![Main spawn, showing how each focal point has at least three different in's and out's. Minor points have at least that minimum.](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/QuakeSpawn.PNG)
+
+![The bottom-center of the main point. Notice the multiple sightlines.](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/Quake%20center.PNG)
+
+![The top-center of said focal point. The center holds the action while the only way to grab the rocket launcher is by dropping down to a location with the most sightlines. ](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/Quakerocketcenter.PNG)
+
+![A route with a staircase connecting a lower and upper point.](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/quakestrairscase.PNG)
+
 Time to write up a feedback form and see if I can convince some friends to play it with me. I wonder if I can find veteran Quake players online that'll test it as well...
+
+I'll also be making shorter video journals documenting major steps of the process, such as a[walkthrough of my greybox](https://youtu.be/bbqCyy-zrVM), along with explaining some of my design thinking along the way. 
