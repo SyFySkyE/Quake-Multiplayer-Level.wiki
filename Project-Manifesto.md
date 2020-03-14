@@ -9,7 +9,7 @@
     <li> Contrast between types of environments. </li>
     <li> Contrast between height levels. </li>
     <li> Contrast between light levels. </li>
-    <li> Contrast between atmosphere for each focal point. </li> 
+    <li> Contrast between atmosphere for each focal point*. </li> 
     </ol>
 <li> Balance in terms of spawns, weapons and powerups. </li>
 <li> Challenges in focal points should reward players, but punish sparingly. (Simply drop them to a lower level). </li>
@@ -22,3 +22,5 @@
 <li> Middleground texture between doors and ends of hallways.</li>
 <li> No Waterfall. Start testing ASAP. Even if it's just blocked out. </li>
 </ol>
+
+* I define a focal point as an area of function and/or visual interest. Paths connect focal points together.
