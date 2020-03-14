@@ -23,4 +23,4 @@
 <li> No Waterfall. Start testing ASAP. Even if it's just blocked out. </li>
 </ol>
 
-* I define a focal point as an area of function and/or visual interest. Paths connect focal points together.
+* I define a focal point as an area of function and/or visual interest. Paths connect focal points together. Areas refer to either a point or a path.
