@@ -1,7 +1,5 @@
 # Manifesto
-## Last update 3/5/20
-As it's still early on, most of my objectives are general points I need to make sure I follow. Specific enivronment and texture tidbits will come later on!
-### Design Objectives
+### COMMAND_CENTER Design Objectives
 <ol>
 <li> Free-for-all.
 <li> Asymmetry (except when symmetry makes sense)</li>
