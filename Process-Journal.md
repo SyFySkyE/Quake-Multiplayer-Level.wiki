@@ -60,3 +60,8 @@ Yikes. This map got really outta control. After I finished desiging the fourth r
 So I ended up starting over from scratch. Well, not really. I had figured out the angles and sizes, I just had to do a better job of keeping everything on grid! 
 
 ![Much better!](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/quakeGood.PNG)
+
+### 3/13/20
+Alright! This iteration is finally complete. As I built out the map, I had some fun ideas on how to spruce up the implementation of the outline. I made sure to alternate between the size of rooms, the height, rooms that connect to multiple levels and the complexity of each room. For rooms that connected to different heights, I made sure each did so differently. One room's stair case circles outside the main focal point. Another has two differing paths where the higher has better items but has holes that drop to to the lower! I also placed the rocket launcher in the middle of the lower point, on top of a brush. The only way to collect it is to drop down from the top, where all the action will be. Everywhere else can see it, but can't reach it. 
+
+Time to write up a feedback form and see if I can convince some friends to play it with me. I wonder if I can find veteran Quake players online that'll test it as well...
