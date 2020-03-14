@@ -39,3 +39,24 @@ Asked for some feedback from my peers (thanks John!), got some helpful advice! A
 - Taking both points into account, Quake maps are typically better when smaller, compact, chaotic.
 
 The solution? Playtest. This week I'll start greyboxing and immediately start testing to see if there are areas where people aren't dying, or if players are confused on where to go or any other issue that may come with having two many areas.
+
+
+### 3/10/20
+Whew! Back. Real life got in the way pretty bad, but we're back! Just in time for a virus to take me out again. Maybe if I get quarantined I can focus on this more... 
+_Anyway._ After some early playtest I had with my previous level, I found that scaling the map back a bit will give the map a greater focus. My goal here was to fix the issues the previous map had: Confusing layout, multiple major focal points that split action up, players couldn't find each other and they couldn't memorize it very well. Let's take a look at the revised map.
+
+![Command_Center 2nd design pass](https://github.com/SyFySkyE/Quake-Multiplayer-Level/raw/master/Art/innit%20map%203%2010%2020-01.png)
+
+Since this map has a focused center and I'm sick of not having a name, I went this COMMAND_CENTER for now.
+
+### 3/11/20
+I've finished about half of the map now. Things are going quite well. I think it'd be interesting for some focal points to have different height levels and ways for the player to explore them. This can count as an entrance/exit. Two of the points used to have a one-way teleport and elevator, but I'd be cutting down an exit and we need at least three for the side points! Also one of the playtesters mentioned liking the ring around the rosie type of path, which is interesting! I thought all players would focus on the center, but maybe I can make interesting paths between the side points as well.
+
+### 3/12/20
+Yikes. This map got really outta control. After I finished desiging the fourth room, which ended up being at an odd angle and a very interesting path within it, my tech debt boiled over. I was focused too much on just getting the block out done while not really focusing on the bad verts that littered the level.
+
+![Yikes!](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/quakeBad.PNG)
+
+So I ended up starting over from scratch. Well, not really. I had figured out the angles and sizes, I just had to do a better job of keeping everything on grid! 
+
+![Much better!](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/quakeGood.PNG)
