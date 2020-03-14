@@ -69,12 +69,16 @@ I'm very curious as to what players will think about the number of pickups, spaw
 Here are some other screens from the initial greybox!
 
 ![Main spawn, showing how each focal point has at least three different in's and out's. Minor points have at least that minimum.](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/QuakeSpawn.PNG)
+Main spawn, showing how each focal point has at least three different in's and out's. Minor points have at least that minimum.
 
 ![The bottom-center of the main point. Notice the multiple sightlines.](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/Quake%20center.PNG)
+The bottom-center of the main point. Notice the multiple sightlines.
 
 ![The top-center of said focal point. The center holds the action while the only way to grab the rocket launcher is by dropping down to a location with the most sightlines. ](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/Quakerocketcenter.PNG)
+The top-center of said focal point. The center holds the action while the only way to grab the rocket launcher is by dropping down to a location with the most sightlines.
 
-![A route with a staircase connecting a lower and upper point.](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/quakestrairscase.PNG)
+![A path with a staircase connecting a lower and upper point.](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/quakestrairscase.PNG)
+A route with a staircase connecting a lower and upper point.
 
 Time to write up a feedback form and see if I can convince some friends to play it with me. I wonder if I can find veteran Quake players online that'll test it as well...
 
