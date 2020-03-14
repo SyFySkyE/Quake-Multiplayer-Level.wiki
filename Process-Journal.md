@@ -82,4 +82,4 @@ A route with a staircase connecting a lower and upper point.
 
 Time to write up a feedback form and see if I can convince some friends to play it with me. I wonder if I can find veteran Quake players online that'll test it as well...
 
-I'll also be making shorter video journals documenting major steps of the process, such as a[walkthrough of my greybox](https://youtu.be/bbqCyy-zrVM), along with explaining some of my design thinking along the way. 
+I'll also be making shorter video journals documenting major steps of the process, such as a [walkthrough of my greybox](https://youtu.be/bbqCyy-zrVM), along with explaining some of my design thinking along the way. 
