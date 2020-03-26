@@ -86,3 +86,90 @@ I'll also be making shorter video journals documenting major steps of the proces
 
 ## 3/19/20
 Thankfully was able to coordinate some playtesting during Quarantine! Thanks to this, I managed to fix a spawn that would glitch out in certain version of Quake such as nQuake and FTE Quake. Over the next few days I'll be digging through the feedback I received and how to implement it!
+
+## 3/26/20
+Alright, finally got a second to look at the feedback. Unfortunately I was only able to get feedback from two players, but hopefully I'll get some more in after today. Due to the quantity of feedback and the fact I'm very lucky to have another playtest session, I'll hold off implementing some of these changes until after today. Nonetheless, helpful data is helpful data. Below I'm going to rewrite the questions I asked players, their individual score, combined score and my own personal reflection of it.
+
+### 1. What place did you get?
+Myself: 1
+Player 1: 2
+Player 2: 3
+I didn't think about it, but the more complex the map is, the bigger advantage the map designer has. This is a problem. My first thought is to not be a participant, but then I wouldn't be able to see firsthand how people play my map since we're working remotely. Actually, maybe I can spectate?? I wonder if the server would allow that. We'll see how many of my friends show up first. Either way, I'm going to record the session and study it later. 
+
+### 2. How easy or difficult was it to learn the map layout? (1 being impossible, 10 being very easy)
+Player 1: 3
+Player 2: 10
+Average: 6.5
+This is an instance where I desperately need more data, as the range is way too high. Both values seem like outliers, or possibly only one of them are. 
+
+### 3. How easy or difficult was it to find other players? (1 being impossible, 10 being very easy)
+Player 1: 7
+Player 2: 10
+Average: 8.5
+This seems good. I was actually a bit worried about this being a problem when I first designed my top-down map. On the other hand, if it's this easy when there's three people, will it too chaotic with four? Something to keep in mind.
+
+### 4. How easy or difficult was it find new weapons or other pickups? (1 being impossible, 10 being very easy)
+Player 1: 9
+Player 2: 10
+Average: 9.5
+While a high number is certainly better than a low number, this instantly tells me that there may be too many pickups in the map. I felt like there certainly was when I was playing by myself, but I wasn't sure how it'd feel with other players. I may expand on this question and add another one below it asking, "On a scale from 1 to 10, 1 being too little, 5 being just right and 10 being too many, how many pickups were there?"
+
+Side note to myself, I may also ask the same question in terms of chaos.
+
+### 5. Did pickups feel as if they were placed in strategic or random positions? (1 being very random, 10 being very strategic)
+Player 1: 4
+Player 2: 7
+Average: 5.5
+I think this confirms my prior suspicion of there being too many pickups, but that isn't all that's wrong here. It's the number AND the placement of the pickups. Players feel like they were thrown about without any real strategy. This is going to be one of my major focus points before fleshing out the map. I will likely take out many of the pickups and place them in more strategic locations. To do this, I'm going to run through the level and think about what item should go in what place, and imagine the many different scenarios the player may run into, or how to emphasize and de-emphasize certain locations and paths. I'll have to do a lot of brainstorming for the proper locations of pickups.
+
+### 6. What areas felt more fun to go to than others? Please describe.
+Player 1: "Hard to say, I felt like combat all happened mostly in one corner (with the lift) and never really moved away. "
+Player 2: "Mid was very active with everyone trying to get the rocket launcher"
+I found these answers pretty fascinating. Player 2's response was what I was hoping for. Action centering in the middle focal point with players trying to get the rocket launcher. Key word: trying. I may be looking too far into this one.
+Player 1's is in direct contrast with player 2's experience. Unfortunately I don't remember exactly how the level played out when I played with them (another reason why I need to record my gameplay in the future). I wish I could see hotspots of activity, but regardless, player 1's experience is extremely valid. I can definitely see the area being a problem since it has multiple spawn points, open in's and out's and a slipgate to that area. This is something I'm going to carefully monitor, and I will definitely modify this area in some way. How much I modify will depend on if I get any more feedback on this area.
+
+### 7. Were there any areas that felt less fun or places you tried to avoid? Please describe.
+Player 1: "Tried to avoid the corridor with holes in it."
+Player 2: "N/a"
+I'm glad I got some feedback on that corridor! That was something I was not sure of and I wanted to test. Player 1 was not a fan, and I think I personally agree. It's something I didn't really realize until I started playing Quake with my peers, but Quake multiplayer, to me, is incredibly fast-paced and rewards quick thinking. Mainly I just blast around at full speed and don't think too much, and the corridor with holes can easily break that flow. So much that Player 1 avoided it, which is not intentional. As I mentioned in my original design, I wanted to not overly punish players for falling through the hole, and I put some items on the lower floor to make it more of an escape plan than a punishment, but it seems like I may have failed in giving that experience. I'm going to see if I receive more feedback on this area, but it most likely will see a revision regardless.
+And while Player 2's "N/a" may be them showing that they liked all of the map, I don't receive any useful information out of that. It may be a sign that they didn't explore the map too much or stayed in one area. Or that they couldn't name the area because it's hard to tell them apart. Or they were just too lazy. I can really only speculate on a non-answer.
+
+### 8. Did you ever die after just spawning? (1 being often, 10 being rare)
+Player 1: 8
+Player 2: 5
+Average: 6.5
+On the good side, but could be better. I definitely remember killing one of them right after they spawned. Although some careful rearranging of spawns and maybe hiding them a bit more should lessen the number of "bad spawns", I think it'd benefit the entire map if the central was more emphasized than the points around it, which would lead to more focus on the center where there is absolutely no spawns.
+
+### 9. How do you feel about the size of the map? (1 being too small, 5 being just right, 10 being too big)
+Player 1: 6
+Player 2: 5
+Average: 5.5
+This is good! This is interesting as the [original design](https://github.com/SyFySkyE/Quake-Multiplayer-Level/raw/master/Art/Initial%20bubble%20chart%203%205%2020-01-01.png) I made was much, much bigger and when I started implementing it, I made it to be much smaller to the point where I was worried about the size. But it seems like it felt good for a Quake map.
+
+### 10. How do you feel about the complexity of the map? (1 being too simple, 5 being just right, 10 being too complex)
+Player 1: 8
+Player 2: 5
+Average: 6.5
+Not too bad, but enough for me to wonder how I could keep the map mostly the same size but make it less complex. Maybe the corridor with the two paths can be changed or modify portions of the map to be more symmetrical. Or, it could be a matter of the map being not being textured yet. Another thing to keep a close eye on today's playtests.
+
+### 11. How much Quake 1 have you played prior to playing this map? (1 meaning none, 10 meaning a lot)
+Player 1: 7
+Player 2: 3
+Average: 5
+Another interesting statistic. It's interesting to note the player with little Quake experience found the level to be more digestible and fun more than the person that didn't. I'm not quite sure what to make of this information, it's something I need more time to think about.
+
+### 12. Overall, how much fun did you find the level? (1 being no fun, 10 being very fun)
+Player 1: 6
+Player 2: 8
+Average: 7
+Lots can be improved, and I have quite a few ideas floating around already. But, I want to wait until today's playtests for increased clarity before I get into too much detail.
+
+### 13. Any closing thoughts on this map?
+Player 1: "The lift being in the middle of a floor with a hole above it meant that a lot of the times you would drop down and be lifted right back up. "
+Player 2: N/a
+I made two fixes to the map before today's playtests. One was a spawn issue I detailed in the last post, the other I've adjusted the lift by checking a "lowTriggerVolume" bool on the lift, which makes it behave like how both Player 1 and I wish. It activates right away if you jump on top of it, but if you fall on it, it won't activate right away.
+
+Closing thoughts.
+One of the big things to focus on is pickups. There needs to be less, but more importantly, they need to be placed in more strategic locations. They need to be placed in a way that induces a suitable flow for the map. Good pickup placement should emphasize the middle and de-emphasize other points as players liked fighting in the middle but not when it focused elsewhere. Emphasizing the center should less the amount of spawn killing, but the spawns themselves should be adjusted, too. Proper placement should help players remember rooms as the rooms would then have a purpose of being, "The room with the super nail gun", or "the room with the super shotgun", helping players remember the rooms by matching it with their function. 
+The corridor with the holes should be rethought, maybe taken out entirely.
+I originally looked at, "The Abandoned Base" for inspiration, but since my map is so much smaller, I should also look at smaller Quake MP maps for additional inspiration. After today's playtesting, I'm going to record their feedback, then combine it with past feedback, make changes before moving onto implementing more complex geometry. 
