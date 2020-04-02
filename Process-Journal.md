@@ -173,3 +173,98 @@ Closing thoughts.
 One of the big things to focus on is pickups. There needs to be less, but more importantly, they need to be placed in more strategic locations. They need to be placed in a way that induces a suitable flow for the map. Good pickup placement should emphasize the middle and de-emphasize other points as players liked fighting in the middle but not when it focused elsewhere. Emphasizing the center should less the amount of spawn killing, but the spawns themselves should be adjusted, too. Proper placement should help players remember rooms as the rooms would then have a purpose of being, "The room with the super nail gun", or "the room with the super shotgun", helping players remember the rooms by matching it with their function. 
 The corridor with the holes should be rethought, maybe taken out entirely.
 I originally looked at, "The Abandoned Base" for inspiration, but since my map is so much smaller, I should also look at smaller Quake MP maps for additional inspiration. After today's playtesting, I'm going to record their feedback, then combine it with past feedback, make changes before moving onto implementing more complex geometry. 
+
+## 4/1/20
+It took a few extra days, but I got some more playtesting data to go off of. 
+
+### 1. What place did you get?
+Player 3: 1
+Me: 2
+Player 2: 3
+Player 1: 4
+Personal note, Player 3 absolutely slaughtered. I'm very curious about what a more experienced player thought of the map.
+
+### 2. How easy or difficult was it to learn the map layout? (1 being impossible, 10 being very easy)
+Player 1: 3
+Player 2: 10
+Player 7: 7
+Average: 6.7
+It seems that, for the most part, players didn't struggle too much learning the map's layout. But, this should be a priority because it's still an issue for some players. By refining the map and shrinking some of the unnecessary parts, hopefully that will make it easier to memorize. Of course, greater set pieces and texturing should make this easier as well.
+
+### 3. How easy or difficult was it to find other players? (1 being impossible, 10 being very easy)
+Player 1: 7
+Player 2: 10
+Player 3: 8
+Average: 8.3
+This seems good. Now I'm a bit wary about shrinking the map in an effort to give it a greater focus. Something to keep an eye out in future iterations.
+
+### 4. How easy or difficult was it find new weapons or other pickups? (1 being impossible, 10 being very easy)
+Player 1: 9
+Player 2: 10
+Player 3: 10
+
+Average: 9.7
+In the future, this should be asked like on a scale from 1-10 where 5 is the sweet spot. 
+
+### 5. Did pickups feel as if they were placed in strategic or random positions? (1 being very random, 10 being very strategic)
+Player 1: 4
+Player 2: 7
+Player 3: 6
+Average: 5.7
+Already working on more strategic pickups. Since my map ended up being much smaller, I need to carefully consider what weapons I want flying around the map. I'm thinking shotguns and nailguns, with a special weapon in the center. I also need to consider where to put these pickups to encourage flow.
+
+### 6. What areas felt more fun to go to than others? Please describe.
+Player 1: "Hard to say, I felt like combat all happened mostly in one corner (with the lift) and never really moved away." 
+Player 2: "Mid was very active with everyone trying to get the rocket launcher"
+Player 3: "I liked how you had to get to the rocket in the central area; it seems like that would be the main place to fight.  I also really liked the elevator but feel like there should be more of them."
+Seems like I'm doing well in the second area. I wonder if I can find another place to throw an elevator... Something to consider for sure.
+
+### 7. Were there any areas that felt less fun or places you tried to avoid? Please describe.
+Player 1: "Tried to avoid the corridor with holes in it."
+Player 2: "N/a"
+Player 3: "The stairwells felt a bit claustrophobic after having such high ceilings in most of the other rooms."
+The stairs in the rooms that split off into two routes definitely feel off now that Player 3 mentioned it. I increased their height while changing some other room's ceiling height so there's still some contrast.
+
+### 8. Did you ever die after just spawning? (1 being often, 10 being rare)
+Player 1: 8
+Player 2: 5
+Player 3: 7
+Average: 6.7
+Other question to look out for during this next iteration when the points are a bit smaller. I changed up some positions so no spawn can be seen from the middle point, and teleport and elevators position the player to look away from spawns. 
+
+### 9. How do you feel about the size of the map? (1 being too small, 5 being just right, 10 being too big)
+Player 1: 6
+Player 2: 5
+Player 3: 6
+Average: 5.7
+This is good! Hopefully this doesn't change now that the rooms are smaller. If so, they'll be enlarged juuust a bit and then we'll retest. 
+
+### 10. How do you feel about the complexity of the map? (1 being too simple, 5 being just right, 10 being too complex)
+Player 1: 8
+Player 2: 5
+Player 3: 5
+Average: 6
+Hopefully this will stick around 5. But just because a map is a bit smaller doesn't mean it can't get more complex.
+
+### 11. How much Quake 1 have you played prior to playing this map? (1 meaning none, 10 meaning a lot)
+Player 1: 7
+Player 2: 3
+Player 3: 9
+Average: 6.3
+Something I'll assume will stay the same throughout playtests. By this point, you either played Quake a bunch or you're fairly new to it. I'm finding these values to not be too related to the other answers I'm being given, not as much as I thought. I thought that more experienced Quake players would find the map easier, but that's not necessarily the case. Nor is it the opposite. Player experience and preference seems to be trumping this value.
+
+### 12. Overall, how much fun did you find the level? (1 being no fun, 10 being very fun)
+Player 1: 6
+Player 2: 8
+Player 3: 8
+Average: 7.3
+I'm confident that I can get this number higher. 
+
+### 13. Any closing thoughts on this map?
+Player 1: "The lift being in the middle of a floor with a hole above it meant that a lot of the times you would drop down and be lifted right back up. "
+Player 2: N/a
+Player 3: "Without textures and/or props it felt a bit confusing at first."
+It might be important to be put some interesting geometry in each area. Right now the focal points are purely from my point of view, not from the players'. Before the next test, I want to have a different set of textures for each room (still just temporary textures), so testers can say, "Oh yeah, the blue room was fun" or "That green room? The one with the elevator? That one sucks."
+
+Closing thoughts.
+After having a few days of playtesting and reflecting, I have a good idea of how to improve the map. In addition to implementing standard fixes, such as spawn location, elevator function and ceiling height, some of the points are gonna be shrunk down a bit. This is an effort to refocus the map and really center in on the focal point. Right now, some of the other points are the same size or even larger than the main point, with ceilings that are higher than the center, too. The other points and paths are gonna be for spawning, chasing or escaping a player. There will also be health pickups throughout that route as well. I really want players to spawn in, grab a weapon and storm the center. Then either chase a player out of the center, escape to grab to grab some health or ammo or possibly get lucky enough to land in the center. I put plenty of routes both in and out of the center to have encourage this. Another thing that's gonna encourage this is pickup placement. It's incredibly important to put these pickups in positions that encourage this flow.
