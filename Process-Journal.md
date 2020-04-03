@@ -271,6 +271,15 @@ After having a few days of playtesting and reflecting, I have a good idea of how
 
 ## 4/3/20
 Alright, just finished up lighting up the level. I'm pretty certain on following this "creepy prison" feel, so I've added a bunch more cages and whatnot. I was planning on having standard enemies in there, but unfortunately enemies don't spawn in multiplayer. I may even rename the map to "Containment Center" or something like that. I'm glad I figured this out before I started texturing. 
+
+Before we move on, let's talk a bit about how the map changed based on the feedback. 
+1. All testers felt like there were too many pickups and that they weren't placed very strategically. I've dramatically reduced the amount of pickups, instead taking careful tally of what's in the map. (1 nail gun, 1 super shotgun, 2 medkits on each floor, 2 nail pickups on each floor and 3 shell pickups. Two on the first, one on the second). I've placed this items throughout the path around the center, and on paths on lead out from the center. So, if you're in the center and you need to recoup your health or ammo, I've put those items juuuust within sight if you're running around the center. The items are purposely placed on paths to encourage exploration.
+The rocket launcher kept its place in the middle as most players liked the concept.
+2. Some players thought the map was confusing. Each point and path now has a bit of complex geometry so players can now tell them apart. The next point also helps mitigate this.
+3. Some players felt that the action stayed in one room, such as the elevator room. In an effort to mitigate both this and the last point, I worked on streamlining the map. This meant shrinking some of the minor points a bit, as some of them were as big as the center one and flow was broken.
+4. Some players felt that they would be spawned into danger. Spawns are now carefully positioned away from other paths, and other focal points have a bit more cover. Players will no longer spawn within eyesight of the center, and they will be spawn off the traveled path. 
+5. Some players enjoyed the elevator but would bother players if they were trying to drop on top of them. Elevators now function a bit different, and there's another one. 
+
 Here are some screen grabs of the map in its current state.
 
 Keep in mind the screengrabs are much darker than they actually are!
