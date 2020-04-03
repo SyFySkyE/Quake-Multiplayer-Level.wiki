@@ -292,4 +292,15 @@ Keep in mind the screengrabs are much darker than they actually are!
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V3/NailgUnlight3.PNG)
 
+As I've mentioned, I'm going to go for more of a prison/containment atmosphere. As such, I wanted the geometry to reflect this and give more of a creepy eerie feeling as they're running through the map between encounters. As you can see from the above screen grabs, the lights are down low, they're a bit sparse. I also added some cages with some peculiar elements that if players get a chance, they'll go... "Huh... What the hell is this far?" Check the screengrabs below!
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V3/Cage%201.PNG)
+A bit hard to see due to the clipping plane, but I initially wanted monsters to spawn within the bars. Not with the intention of hurting players, but just as a creepy backdrop. As monsters can't be spawned in deathmatches, I'll have to communicate this idea in another way.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V3/Cage%202.PNG)
+Another cage, this time with a creaky moving platform within. While I know players will never stop long enough to watch, the platform actually moves in an upside-down pentagram motion.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V3/NewFocal.PNG)
+This beaut is the new ceiling above the center. I might put a new question in my feedback form, asking what players think is the environment the map takes place in. I'm very curious now! Sidenote, ever since I made the decision to be a containment center, this map now looks much more Quake-ish.
+
 Hopefully next week I can get some more play testing in to see how people like the new changes. After that, I really wanna focus on texturing and we'll be about done!
