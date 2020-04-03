@@ -268,3 +268,19 @@ It might be important to be put some interesting geometry in each area. Right no
 
 Closing thoughts.
 After having a few days of playtesting and reflecting, I have a good idea of how to improve the map. In addition to implementing standard fixes, such as spawn location, elevator function and ceiling height, some of the points are gonna be shrunk down a bit. This is an effort to refocus the map and really center in on the focal point. Right now, some of the other points are the same size or even larger than the main point, with ceilings that are higher than the center, too. The other points and paths are gonna be for spawning, chasing or escaping a player. There will also be health pickups throughout that route as well. I really want players to spawn in, grab a weapon and storm the center. Then either chase a player out of the center, escape to grab to grab some health or ammo or possibly get lucky enough to land in the center. I put plenty of routes both in and out of the center to have encourage this. Another thing that's gonna encourage this is pickup placement. It's incredibly important to put these pickups in positions that encourage this flow.
+
+## 4/3/20
+Alright, just finished up lighting up the level. I'm pretty certain on following this "creepy prison" feel, so I've added a bunch more cages and whatnot. I was planning on having standard enemies in there, but unfortunately enemies don't spawn in multiplayer. I may even rename the map to "Containment Center" or something like that. I'm glad I figured this out before I started texturing. 
+Here are some screen grabs of the map in its current state.
+
+Keep in mind the screengrabs are much darker than they actually are!
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V3/NailgUnlight.PNG)
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V3/NailgUnlight1.PNG)
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V3/NailgUnlight2.PNG)
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V3/NailgUnlight3.PNG)
+
+Hopefully next week I can get some more play testing in to see how people like the new changes. After that, I really wanna focus on texturing and we'll be about done!
