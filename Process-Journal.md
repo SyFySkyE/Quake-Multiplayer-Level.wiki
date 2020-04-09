@@ -84,6 +84,8 @@ Time to write up a feedback form and see if I can convince some friends to play 
 
 I'll also be making shorter video journals documenting major steps of the process, such as a [walkthrough of my greybox](https://youtu.be/bbqCyy-zrVM), along with explaining some of my design thinking along the way. 
 
+[<img src="https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/V2/NewFocal1.PNG?raw=true>](https://youtu.be/bbqCyy-zrVM)
+
 ## 3/19/20
 Thankfully was able to coordinate some playtesting during Quarantine! Thanks to this, I managed to fix a spawn that would glitch out in certain version of Quake such as nQuake and FTE Quake. Over the next few days I'll be digging through the feedback I received and how to implement it!
 
