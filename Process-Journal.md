@@ -449,3 +449,20 @@ Green room! Notice the slits in the ground. A player traveling through green roo
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/BlueRoom.PNG)
 And blue room, right below green room. Players can look up and shoot toward players in green room.
+
+Before we go, let's look at some charts I've gathered using the data across the iterations.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/MapLearningCurve.PNG)
+Interesting how this shot up. I think adding architectural nuances, different function and trimming the fat from the level helped with learning the map layout quite a bit. Slimming the map down and focusing on the center really helped this. 
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/MapComplexity.PNG)
+A good improvement. Going with simpler rooms and functions seemed to help quite a bit.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/MapPlacement.PNG)
+This is probably the most drastic change. Going with fewer items and carefully placing each one made a dramatic difference. Definitely the biggest change that was made. 
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/SpawnKill.PNG)
+Unfortunately, this got worse in its latest incarnation. Slimming down the map improved the overall experience, but the increased focus on the center meant the points more closely located were contested more often. These spawn areas should be deleted entirely and moved elsewhere I believe. I should be mindful of how trimming the fat off maps makes existing spawns closer to the action.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/Fun.PNG)
+A slight improvement overall. Refocusing the map and giving it little details definitely showed off in playtests. Players really liked the center and the little details.
