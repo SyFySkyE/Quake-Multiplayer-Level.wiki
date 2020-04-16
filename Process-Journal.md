@@ -306,3 +306,146 @@ Another cage, this time with a creaky moving platform within. While I know playe
 This beaut is the new ceiling above the center. I might put a new question in my feedback form, asking what players think is the environment the map takes place in. I'm very curious now! Sidenote, ever since I made the decision to be a containment center, this map now looks much more Quake-ish.
 
 Hopefully next week I can get some more play testing in to see how people like the new changes. After that, I really wanna focus on texturing and we'll be about done!
+
+## 4/9/20
+Alright got another round of playtesting in! 
+
+### What place did you get?
+Player 1: 2
+Player 2: 3
+Player 3: 4
+I just barely edged out this one. Interesting to note that I didn't clean house this time. Maybe the map is a bit easier to play and learn.
+
+### How easy or difficult was it to learn the map layout? (1 being impossible, 10 being very easy)
+Player 1: 7
+Player 2: 9
+Player 3: 6
+Average: 7.33
+A noticeable improvement over the last iterations, but I'm confident I can get this higher. When I start textering, I'm going to focus on each area having their own distinct texture groups. I'm hoping this will increase memorability. 
+
+### How easy or difficult was it to find other players? (1 being impossible, 10 being very easy)
+Player 1: 9
+Player 2: 9
+Player 3: 7
+Average: 8.3
+Same number as before. I'm pretty happy with this result.
+
+### How did you feel about the quantity of pickups on the map? (1 being almost none, 5 being just right, 10 being way too many)
+Player 1: 6
+Player 2: 5
+Player 3 6
+Average: 5.67
+Side note: This question used to be, "How easy was it to find pickups?" but I felt the question didn't really answer whether the number of pickups felt good. This was very interesting to iterate on! I originally felt like I needed tons and tons of items, but after taking all of them out and adding in a very, very small fraction of them, I felt that the map would surely suffer for it. But players really liked it more it would seem!
+
+### Did pickups feel as if they were placed in strategic or random positions? (1 being very random, 10 being very strategic)
+Player 1: 8
+Player 2: 10
+Player 3: 7
+Average: 8.3
+As expected, a very noticeable improvement!
+
+### What areas felt more fun to go to than others? Please describe.
+Player 1: I liked the teleporter area, but I was ducking around basically everywhere. 
+Player 2: Rocket gun room because it provided a large enough space to shoot safely but also gave a lot of ways to escape.
+Player 3: The area around the rocket launcher surprised me a lot, as players could drop down and catch someone off guard pretty easily, so I liked it.
+
+The rocket room might be the most untouched area throughout this entire process. I wonder if I could make it even more special-looking somehow.
+
+### Were there any areas that felt less fun or places you tried to avoid? Please describe.
+Player 1: The staircase areas, not sure exactly why, but I tended to move away from them asap. 
+Player 2: Escalators. Just couldn't really use them because they'd either take a bit to activate or I'd fall off.
+Player 3: The elevators felt more like they were in the way than being used for transportation.
+
+Those darn elevators are back at it again! I'll take another stab at making them work, taking them out if I gotta. Also the stairs comment is interesting. Replaying my map now, visibility is pretty low in these areas, and when I shrunk them, the staircases are a bit cramped now. I think I'll widen them up and make sure that paths have a clear light.
+
+### Did you ever die after just spawning? (1 being often, 10 being rare)
+Player 1: 8
+Player 2: 3
+Player 3: 5
+
+Yikes, the spawn killing is happening pretty badly right now. This next week I'm going to re-position and re-orient all my spawns so they're as safe as possible. 
+
+### How do you feel about the size of the map? (1 being too small, 5 being just right, 10 being too big)
+Player 1: 5
+Player 2: 6
+Player 3: 4
+Average: 5
+
+Ooh, a perfect score! I need to keep an eye on this when I slightly adjust the size of some of these rooms.
+
+### How do you feel about the complexity of the map? (1 being too simple, 5 being just right, 10 being too complex)
+Player 1: 6
+Player 2: 5
+Player 3: 5
+Average: 5.3
+
+Another sweet spot. Not much to say on these values, we've iterated till we hit the sweet spot.
+
+### How much Quake 1 have you played prior to playing this map? (1 meaning none, 10 meaning a lot)
+Player 1: 8
+Player 2: 2
+Player 3: 7
+Average: 5.67
+
+I'm really not sure exactly what I was expecting when I put this question in. I suppose I was expecting some kind of pattern to emerge, like people who played Quake a lot or not at all would tend to like it more or less, but it really didn't end up that way. And the more I think about it, the more I think that's right. Players can tell a good map from a bad map, regardless of their play experience. Any art consumers can detect a sense of quality, regardless of their ability to articulate it.
+
+### Overall, how much fun did you find the level? (1 being no fun, 10 being very fun)
+
+Player 1: 9
+Player 2: 8
+Player 3: 7
+Average: 8
+
+A smooth curve upward across all versions. I'm hoping putting in some little tweaks and texturing will give it enough personality to bump up this number.
+
+### Any closing thoughts on this map?
+Player 1: Change the inner skybox texture to lava. 
+Player 2: Thought the amount of thought and details(pentagram on the lava ceiling, skybox) behind this were nice! 
+Player 3: I like that pentagram.
+
+Closing thoughts: People definitely liked the little details I threw in! I'll definitely be focusing on that during this next week. I think I'll double down on the containment center from hell concept I've been developing throughout the course of this map, and this next post will mostly consist of pictures showing how I utilized that concept amongst other feedback!
+
+## 4/15/20
+As of last night, Containment_Center is complete.
+Let's walk through hell one last time, shall we?
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/UpperCenter.PNG)
+Really happy with how the upper center turned out. 
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/UpperRing.PNG)
+This is the upper room with the lift. Notice the larger lift hole. The lift is much, much more forgiving now. 
+Keep note that due to how Snip Clip works, the wall and ceiling comes off much darker than it really is.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/TPSecond.PNG)
+One of the rooms with a teleporter, next to the lift. Notice the interim textures between texture groups.
+Snip Clip makes this picture seem much darker than it really is, even after a Photoshop touch up.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/StairUpper.PNG)
+Upper stair area next to the nailgun. Note the horizontal pillar hanging over the stairs. I really wish I had more room for structural design like this in other parts of the level.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Spawn1.PNG)
+One of the main spawn areas. I put a bright red light in the cage in the back where I originally wanted to spawn harmless bad guys in, giving it more of a "containment" feel.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/ShotgunToMain.PNG)
+Didn't realize until I was passing by this path that it looked too metal.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/ShotgunRoom.PNG)
+Note the highlight over the super shotgun. I really liked these wall textures... The house gives a bit of cover, although players can still shoot through the slits!
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/PathToSpawn1.PNG)
+Staircase leading from one of the main spawn points. The interim textures might need to be a bit different here....
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/NailGun.PNG)
+The room with the nailgun, in one of the staircases. One of my playtesters mentioned that they moved away from the stairs after I had shrunk them, so I enlarged it just a bit this time.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/LowerCenter.PNG)
+The lower part of the center area. This part I wanted to give it a bit of an underground feel, like a containment cell deep underground. The orange-ish dirt wells and the yellow warning/construction strips were meant to convey this feel.
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/LiftLower.PNG)
+The area with the lift! Much more forgiving now. I have yet to slip off or bang my head going up. When I got feedback that the lift was still causing problems, I wasn't quite sure how to address it. The elevator couldn't really go bigger otherwise it'd clip and become a bit of a nuisance. When I was brainstorming on how to fix it, I realized that players would only jump on it from the front of it or the back, not the sides. So I found that by only lengthening it on the Z-axis and not the sides, players stopped sliding off of it or hitting their head while ascending. 
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/GreenRoom.PNG)
+Green room! Notice the slits in the ground. A player traveling through green room and follow players who are below and ambush them! Or even shoot through the slits!
+
+![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/BlueRoom.PNG)
+And blue room, right below green room. Players can look up and shoot toward players in green room.
