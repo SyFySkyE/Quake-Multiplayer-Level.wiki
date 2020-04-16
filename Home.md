@@ -1,4 +1,4 @@
-Welcome to the home of the Command_Center wiki!
+Welcome to the home of the Containment_Center wiki!
 
 You can 2D top-down map and its revision history [here!](https://github.com/SyFySkyE/Quake-Multiplayer-Level/wiki/2D-Top-Down-Map)
 
