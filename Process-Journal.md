@@ -466,3 +466,8 @@ Unfortunately, this got worse in its latest incarnation. Slimming down the map i
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/Fun.PNG)
 A slight improvement overall. Refocusing the map and giving it little details definitely showed off in playtests. Players really liked the center and the little details.
+
+I also changed up the map a bit based on watching others play my map. After some careful consideration, I took out the elevator in what is now blue room. The elevator that stayed no longer has the low trigger bool enabled as players were confused on its function and how it took a few seconds to activate. I also reordered the pickups in the level to help with breadcrumbing players throughout the level. And lastly, I reoriented spawns once again to be as out of the main center as possible. Players spawn in front of focal points to help with orientation. 
+
+## 4/16/20
+A detailed walkthrough of my map can be found [here](https://youtu.be/yFJ4rt19lrE). Once again, many thanks to my close friends that helped test the map for me, shout out to SiN for their custom .wad, many thanks to the Quake mapping discord for being incredibly nice for a newbie like myself, and thank you for reading this. This was really fun, and I hope to make some custom maps again shortly! For now, the map download has been properly [released].(https://github.com/SyFySkyE/Quake-Multiplayer-Level/releases/tag/v1.0). 
