@@ -410,61 +410,78 @@ As of last night, Containment_Center is complete.
 Let's walk through hell one last time, shall we?
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/UpperCenter.PNG)
+
 Really happy with how the upper center turned out. 
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/UpperRing.PNG)
+
 This is the upper room with the lift. Notice the larger lift hole. The lift is much, much more forgiving now. 
 Keep note that due to how Snip Clip works, the wall and ceiling comes off much darker than it really is.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/TPSecond.PNG)
+
 One of the rooms with a teleporter, next to the lift. Notice the interim textures between texture groups.
 Snip Clip makes this picture seem much darker than it really is, even after a Photoshop touch up.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/StairUpper.PNG)
+
 Upper stair area next to the nailgun. Note the horizontal pillar hanging over the stairs. I really wish I had more room for structural design like this in other parts of the level.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Spawn1.PNG)
 One of the main spawn areas. I put a bright red light in the cage in the back where I originally wanted to spawn harmless bad guys in, giving it more of a "containment" feel.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/ShotgunToMain.PNG)
+
 Didn't realize until I was passing by this path that it looked too metal.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/ShotgunRoom.PNG)
+
 Note the highlight over the super shotgun. I really liked these wall textures... The house gives a bit of cover, although players can still shoot through the slits!
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/PathToSpawn1.PNG)
+
 Staircase leading from one of the main spawn points. The interim textures might need to be a bit different here....
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/NailGun.PNG)
+
 The room with the nailgun, in one of the staircases. One of my playtesters mentioned that they moved away from the stairs after I had shrunk them, so I enlarged it just a bit this time.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/LowerCenter.PNG)
+
 The lower part of the center area. This part I wanted to give it a bit of an underground feel, like a containment cell deep underground. The orange-ish dirt wells and the yellow warning/construction strips were meant to convey this feel.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/LiftLower.PNG)
+
 The area with the lift! Much more forgiving now. I have yet to slip off or bang my head going up. When I got feedback that the lift was still causing problems, I wasn't quite sure how to address it. The elevator couldn't really go bigger otherwise it'd clip and become a bit of a nuisance. When I was brainstorming on how to fix it, I realized that players would only jump on it from the front of it or the back, not the sides. So I found that by only lengthening it on the Z-axis and not the sides, players stopped sliding off of it or hitting their head while ascending. 
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/GreenRoom.PNG)
+
 Green room! Notice the slits in the ground. A player traveling through green room and follow players who are below and ambush them! Or even shoot through the slits!
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/BlueRoom.PNG)
+
 And blue room, right below green room. Players can look up and shoot toward players in green room.
 
 Before we go, let's look at some charts I've gathered using the data across the iterations.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/MapLearningCurve.PNG)
+
 Interesting how this shot up. I think adding architectural nuances, different function and trimming the fat from the level helped with learning the map layout quite a bit. Slimming the map down and focusing on the center really helped this. 
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/MapComplexity.PNG)
+
 A good improvement. Going with simpler rooms and functions seemed to help quite a bit.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/MapPlacement.PNG)
+
 This is probably the most drastic change. Going with fewer items and carefully placing each one made a dramatic difference. Definitely the biggest change that was made. 
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/SpawnKill.PNG)
+
 Unfortunately, this got worse in its latest incarnation. Slimming down the map improved the overall experience, but the increased focus on the center meant the points more closely located were contested more often. These spawn areas should be deleted entirely and moved elsewhere I believe. I should be mindful of how trimming the fat off maps makes existing spawns closer to the action.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Data/Fun.PNG)
+
 A slight improvement overall. Refocusing the map and giving it little details definitely showed off in playtests. Players really liked the center and the little details.
 
 I also changed up the map a bit based on watching others play my map. After some careful consideration, I took out the elevator in what is now blue room. The elevator that stayed no longer has the low trigger bool enabled as players were confused on its function and how it took a few seconds to activate. I also reordered the pickups in the level to help with breadcrumbing players throughout the level. And lastly, I reoriented spawns once again to be as out of the main center as possible. Players spawn in front of focal points to help with orientation. 
