@@ -314,6 +314,7 @@ Alright got another round of playtesting in!
 Player 1: 2
 Player 2: 3
 Player 3: 4
+
 I just barely edged out this one. Interesting to note that I didn't clean house this time. Maybe the map is a bit easier to play and learn.
 
 ### How easy or difficult was it to learn the map layout? (1 being impossible, 10 being very easy)
@@ -321,6 +322,7 @@ Player 1: 7
 Player 2: 9
 Player 3: 6
 Average: 7.33
+
 A noticeable improvement over the last iterations, but I'm confident I can get this higher. When I start textering, I'm going to focus on each area having their own distinct texture groups. I'm hoping this will increase memorability. 
 
 ### How easy or difficult was it to find other players? (1 being impossible, 10 being very easy)
@@ -328,6 +330,7 @@ Player 1: 9
 Player 2: 9
 Player 3: 7
 Average: 8.3
+
 Same number as before. I'm pretty happy with this result.
 
 ### How did you feel about the quantity of pickups on the map? (1 being almost none, 5 being just right, 10 being way too many)
@@ -335,6 +338,7 @@ Player 1: 6
 Player 2: 5
 Player 3 6
 Average: 5.67
+
 Side note: This question used to be, "How easy was it to find pickups?" but I felt the question didn't really answer whether the number of pickups felt good. This was very interesting to iterate on! I originally felt like I needed tons and tons of items, but after taking all of them out and adding in a very, very small fraction of them, I felt that the map would surely suffer for it. But players really liked it more it would seem!
 
 ### Did pickups feel as if they were placed in strategic or random positions? (1 being very random, 10 being very strategic)
@@ -342,6 +346,7 @@ Player 1: 8
 Player 2: 10
 Player 3: 7
 Average: 8.3
+
 As expected, a very noticeable improvement!
 
 ### What areas felt more fun to go to than others? Please describe.
@@ -428,6 +433,7 @@ Snip Clip makes this picture seem much darker than it really is, even after a Ph
 Upper stair area next to the nailgun. Note the horizontal pillar hanging over the stairs. I really wish I had more room for structural design like this in other parts of the level.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/Spawn1.PNG)
+
 One of the main spawn areas. I put a bright red light in the cage in the back where I originally wanted to spawn harmless bad guys in, giving it more of a "containment" feel.
 
 ![](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/ShotgunToMain.PNG)
